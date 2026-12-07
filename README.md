@@ -37,17 +37,6 @@ TECHNOLOGIES USED
 - Jupyter Notebook
 
 
-PROJECT STRUCTURE
-
-Community-Detection-Algorithm-Analysis/
-|
-|-- AlgorithmsImplementation.ipynb
-|-- community_detection_results.json
-|-- dolphins.gml
-|-- requirements.txt
-|-- README.md
-
-
 EVALUATION AND RESULTS
 
 The implemented algorithms are evaluated using modularity scores to compare the quality of the detected communities.
